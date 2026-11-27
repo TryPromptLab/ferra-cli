@@ -1,0 +1,46 @@
+{
+  "name": "ferra",
+  "version": "1.0.0",
+  "description": "Ferra CLI - schedule social media posts from your terminal or your AI agent",
+  "main": "dist/index.js",
+  "bin": {
+    "ferra": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "ferra",
+    "cli",
+    "social-media",
+    "scheduling",
+    "ai-agent"
+  ],
+  "author": "PromptLab",
+  "license": "AGPL-3.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TryPromptLab/ferra-cli.git"
+  },
+  "homepage": "https://tryferra.co",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2",
+    "yargs": "^17.7.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.19",
+    "@types/yargs": "^17.0.32",
+    "tsup": "^8.5.1",
+    "typescript": "^5.3.3"
+  }
+}
