@@ -8,12 +8,12 @@ metadata: {"openclaw":{"emoji":"🌎","requires":{"bins":[],"env":["FERRA_API_KE
 ## Install Ferra if it doesn't exist
 
 ```bash
-npm install -g ferra
+npm install -g @tryferra/cli
 # or
-pnpm install -g ferra
+pnpm install -g @tryferra/cli
 ```
 
-npm release: https://www.npmjs.com/package/ferra
+npm release: https://www.npmjs.com/package/@tryferra/cli
 ferra cli github: https://github.com/TryPromptLab/ferra-cli
 official website: https://tryferra.co
 ---

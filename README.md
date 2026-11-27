@@ -5,7 +5,7 @@ Schedule social media posts on [Ferra](https://tryferra.co) from your terminal, 
 ## Install
 
 ```bash
-npm install -g ferra
+npm install -g @tryferra/cli
 ```
 
 ## Log in
